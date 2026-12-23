@@ -57,10 +57,10 @@ On tracts it has never seen, the final model predicts adult income within about 
 
 | Step | Notebook | What it does |
 | :---- | :---- | :---- |
-| 1\. Data Wrangling | `Capstone_Two_Data_Wrangling.ipynb` | Merges the two files and cleans missing values and duplicates. Result: 752 tracts × 17 columns |
-| 2\. Exploratory Data Analysis | `Capstone_Two_EDA.ipynb` | Profiles, hypothesis tests, visualizations, log transforms and VIF-based feature selection |
-| 3\. Pre-processing | `Capstone_Two_Preprocessing.ipynb` | State dummies (DC baseline), StandardScaler, 80/20 split stratified by state |
-| 4\. Modeling | `Capstone_Two_Modeling.ipynb` | Baseline, Linear/Ridge/Lasso, Random Forest and Gradient Boosting with GridSearchCV. Final model selection |
+| 1\. Data Wrangling | `Data_Wrangling.ipynb` | Merges the two files and cleans missing values and duplicates. Result: 752 tracts × 17 columns |
+| 2\. Exploratory Data Analysis | `EDA.ipynb` | Profiles, hypothesis tests, visualizations, log transforms and VIF-based feature selection |
+| 3\. Pre-processing | `Preprocessing.ipynb` | State dummies (DC baseline), StandardScaler, 80/20 split stratified by state |
+| 4\. Modeling | `Modeling.ipynb` | Baseline, Linear/Ridge/Lasso, Random Forest and Gradient Boosting with GridSearchCV. Final model selection |
 | 5\. Final Report | `Capstone_Final_Report.pdf` | Problem, approach, findings, recommendations and further research |
 
 ## Final Model Features
@@ -89,10 +89,10 @@ On tracts it has never seen, the final model predicts adult income within about 
 │   ├── raw/                     # original Opportunity Atlas downloads (unedited)
 │   └── processed/               # dc_tracts_clean.csv, eda_features.csv, X/y train and test files
 ├── notebooks/
-│   ├── Capstone_Two_Data_Wrangling.ipynb
-│   ├── Capstone_Two_EDA.ipynb
-│   ├── Capstone_Two_Preprocessing.ipynb
-│   └── Capstone_Two_Modeling.ipynb
+│   ├── Data_Wrangling.ipynb
+│   ├── EDA.ipynb
+│   ├── Preprocessing.ipynb
+│   └── Modeling.ipynb
 ├── models/
 │   ├── final_linear_regression.joblib
 │   ├── model_metrics.txt        # final model features, parameters, hyperparameters, metrics
